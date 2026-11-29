@@ -1,7 +1,5 @@
 <p align="center">
-  <img src="screensh<img width="1024" height="1024" alt="image_4a435852" src="https://github.com/user-attachments/assets/095560e5-362f-4cb1-a8cd-0cc0b29bafa6" />
-ots/logo.p![Uploading Screenshot 2026-11-29 130754.png…]()
-ng" alt="Traklyn Logo" width="140" />
+  <img src="screenshots/logo.png" alt="Traklyn Logo" width="140" />
 </p>
 
 # Traklyn
