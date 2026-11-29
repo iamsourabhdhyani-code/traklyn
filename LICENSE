@@ -1,0 +1,20 @@
+Copyright (c) 2026 Sourabh Dhyani. All rights reserved.
+
+Traklyn and its original code, branding, logo, and assets are the exclusive
+property of Sourabh Dhyani. No part of Traklyn may be modified, redistributed,
+repackaged, rebranded, or sold without prior written permission from the
+copyright owner. Users are permitted to download and use the distributed
+application for personal or editing workflows as provided.
+
+---
+Third-Party Notices:
+
+1. FFmpeg:
+   This software may include or interact with FFmpeg (https://ffmpeg.org/),
+   which is licensed under the GNU Lesser General Public License (LGPL) or
+   GNU General Public License (GPL), depending on the build configuration.
+   FFmpeg is copyright of its respective authors.
+
+2. Open-Source Libraries & Dependencies:
+   Other third-party components and packages used in building or running this
+   project remain subject to their respective open-source licenses.
